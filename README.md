@@ -12,4 +12,4 @@ You can customize the addon via the HandyNotes options menu:
 - Icon size (scale)  
 - Icon transparency (alpha)  
 - Show all icons, even if you have already visited the candy buckets
-![](https://i.ibb.co/svgdzS7b/HN-LF.jpg).
+[![HN-LF.jpg](https://i.postimg.cc/2yPDt5hC/HN-LF.jpg)](https://postimg.cc/rRC30MfH)
