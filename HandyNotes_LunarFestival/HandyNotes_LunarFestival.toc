@@ -3,11 +3,12 @@
 ## Notes: Displays the locations of Lunar Festival elders.
 ## Notes-ruRU: Добавляет на карту расположение предков Лунного фестиваля.
 ## Author: Bianconeri
-## Version: 1.0.0
+## Version: 1.0.1
 ## X-Category: Map & Minimap
 ## SavedVariables: HandyNotes_LunarFestivalDB
 ## Dependencies: HandyNotes
 
 Locale-enUS.lua
+Locale-ruRU.lua
 HNLF_Data.lua
 Core.lua
