@@ -1,0 +1,13 @@
+## Interface: 30300
+## Title: HandyNotes_LunarFestival
+## Notes: Displays the locations of Lunar Festival elders.
+## Notes-ruRU: Добавляет на карту расположение предков Лунного фестиваля.
+## Author: Bianconeri
+## Version: 1.0.0
+## X-Category: Map & Minimap
+## SavedVariables: HandyNotes_LunarFestivalDB
+## Dependencies: HandyNotes
+
+Locale-enUS.lua
+HNLF_Data.lua
+Core.lua
